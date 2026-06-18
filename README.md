@@ -1,6 +1,6 @@
 # Research-driven tools & demos in Java & Python — ML, time‑series, ONNX, and routing optimization
 
-I build small, reproducible tools and research demos in Java, Python, and PHP focused on machine learning (time-series & LSTM), ONNX model export/inference, and combinatorial optimization (vehicle routing / MDVRP). This profile collects runnable experiments, dataset & benchmark generators, solver implementations, and practical web utilities.
+I develop reproducible research software in Java and Python for Computational Intelligence, Deep Learning, and Evolutionary Computation. My work emphasizes time‑series forecasting (LSTM, ONNX export), hybrid memetic solvers and benchmark generation for vehicle‑routing problems (MDVRP/AGTSP), plus notebooks and utilities that enable experiment replication and evaluation. See My‑Publications and linked repos for papers, datasets, and runnable code.
 
 Notable projects
 
